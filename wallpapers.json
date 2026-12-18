@@ -33,5 +33,15 @@
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/1.jpg",
     "category": "Khatu Shyam",
     "isNew": "false"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/S/2.mp4",
+    "category": "Videos",
+    "isNew": "true"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/S/1.mp4",
+    "category": "Videos",
+    "isNew": "true"
   }
 ]
