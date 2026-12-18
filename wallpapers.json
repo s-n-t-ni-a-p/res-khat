@@ -1,22 +1,37 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/4.jpg",
+    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/7.jpg",
     "category": "Khatu Shyam",
     "isNew": "true"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/6.jpg",
+    "category": "Khatu Shyam",
+    "isNew": "true"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/5.jpg",
+    "category": "Khatu Shyam",
+    "isNew": "true"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/4.jpg",
+    "category": "Khatu Shyam",
+    "isNew": "false"
   },
   {
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/3.jpg",
     "category": "Khatu Shyam",
-    "isNew": "true"
+    "isNew": "false"
   },
   {
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/2.jpg",
     "category": "Khatu Shyam",
-    "isNew": "true"
+    "isNew": "false"
   },
   {
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/K/1.jpg",
     "category": "Khatu Shyam",
-    "isNew": "true"
+    "isNew": "false"
   }
 ]
