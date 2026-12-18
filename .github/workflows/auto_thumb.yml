@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - 'K/**'
+      - 'S/**'
       # - 'RK/**'
       # YAHAN SE '- 'O/**'' HATA DIYA GAYA HAI
       # - 'R/**'
