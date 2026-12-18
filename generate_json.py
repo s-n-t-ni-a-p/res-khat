@@ -7,8 +7,8 @@ base_raw_url = "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khat/main/"
 
 # YAHAN SE 'O': 'Others' HATA DIYA GAYA HAI
 folders = {
-    "K": "Khatu Shyam"
-    
+    "K": "Khatu Shyam",
+    "S": "Videos"    
 }
 
 def get_file_age_in_days(filepath):
