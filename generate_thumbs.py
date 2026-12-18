@@ -95,7 +95,7 @@ def cleanup_orphaned_thumbnails(directory):
 
 if __name__ == "__main__":
     # ⭐ YAHAN SE 'O' (Others folder) KO HATA DIYA GAYA HAI
-    target_folders = ["K"]
+    target_folders = ["K","S"]
     for folder in target_folders:
         if os.path.exists(folder):
             generate_thumbnails(folder)
